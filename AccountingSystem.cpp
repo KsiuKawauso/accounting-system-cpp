@@ -139,7 +139,8 @@ void printCheck(vector<int> uzsakymas, vector<int> kiekiai) {
 
 int main() {
     SetConsoleOutputCP(CP_UTF8);
-    
+    SetConsoleCP(CP_UTF8);
+
     getData();
 
     if (menuList.empty()) {
